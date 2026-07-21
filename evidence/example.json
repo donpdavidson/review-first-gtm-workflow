@@ -1,0 +1,59 @@
+{
+  "audit": [
+    {
+      "action": "draft_created",
+      "actor": "draft-engine",
+      "event_sha256": "ac44452c4948983eea7bb87719f0865e0d37a8d8fa98a093af4c53f123ade217",
+      "from": "INTAKE",
+      "idempotency_key": "step-1",
+      "operation_sha256": "a6a32481b66c918af8d0a2ccc0770ed61fb0229aab98d0059ce6b850271a9768",
+      "previous_event_sha256": "901131d838b17aac0f7885b81e03cbdc9f5157a00343d30ab22083685ed1416a",
+      "record_id": "SYNTH-PROSPECT-001",
+      "sequence": 1,
+      "to": "DRAFTED"
+    },
+    {
+      "action": "review_requested",
+      "actor": "workflow",
+      "event_sha256": "7a4a73c5539c75a29b6478f63b25f0654b1e304b13f217ce76d7148bc588f2a0",
+      "from": "DRAFTED",
+      "idempotency_key": "step-2",
+      "operation_sha256": "dbd57035edbc147a0f8cfd958d11d18abfb40ab43185705312622d8c846ffc7a",
+      "previous_event_sha256": "ac44452c4948983eea7bb87719f0865e0d37a8d8fa98a093af4c53f123ade217",
+      "record_id": "SYNTH-PROSPECT-001",
+      "sequence": 2,
+      "to": "REVIEW_PENDING"
+    },
+    {
+      "action": "approval_recorded",
+      "actor": "reviewer-a",
+      "event_sha256": "b94906dbd077d949442a67125b5bc18baacb72b08f57bc013bca1c589f4b0fa5",
+      "from": "REVIEW_PENDING",
+      "idempotency_key": "step-3",
+      "operation_sha256": "975a078e987826c99f1f5dc98cf44cea9fe47d3b5199d6909becd5755e37281a",
+      "previous_event_sha256": "7a4a73c5539c75a29b6478f63b25f0654b1e304b13f217ce76d7148bc588f2a0",
+      "record_id": "SYNTH-PROSPECT-001",
+      "review_basis": "caller_supplied_synthetic_review_no_identity_evidence",
+      "sequence": 3,
+      "to": "APPROVED"
+    },
+    {
+      "action": "evidence_recorded",
+      "actor": "workflow",
+      "event_sha256": "a0a7e8b20201d1ec603ebd035abe50e6c0008ee6e6ce81281d2d7809e6fc2b4a",
+      "from": "APPROVED",
+      "idempotency_key": "step-4",
+      "operation_sha256": "442fbef210ab12ccb8a5554756002772cbc699a422c13707aab19430290342ca",
+      "previous_event_sha256": "b94906dbd077d949442a67125b5bc18baacb72b08f57bc013bca1c589f4b0fa5",
+      "record_id": "SYNTH-PROSPECT-001",
+      "sequence": 4,
+      "to": "RECORDED"
+    }
+  ],
+  "audit_integrity": "PASS",
+  "draft": "Hello operations lead, I noticed manual review steps are slowing handoffs. Would a short review be useful?",
+  "external_effects": [],
+  "record_id": "SYNTH-PROSPECT-001",
+  "review_identity_evidence": "not_collected",
+  "state": "RECORDED"
+}

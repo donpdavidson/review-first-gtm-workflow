@@ -1,0 +1,9 @@
+[project]
+name = "review-first-gtm-workflow"
+version = "0.1.0"
+description = "Synthetic review-first workflow with idempotency and a no-send boundary."
+requires-python = ">=3.11"
+dependencies = []
+
+[tool.unittest]
+start-directory = "tests"

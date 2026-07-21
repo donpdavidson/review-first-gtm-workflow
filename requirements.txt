@@ -1,0 +1,1 @@
+# Zero third-party dependencies. See DEPENDENCIES.md.
